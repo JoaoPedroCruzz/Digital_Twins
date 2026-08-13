@@ -1,0 +1,6 @@
+HEATMAP
+
+"The blank squares in the heatmap indicate sensors with zero variance. Since parameters like Druck and Specimen Radius
+remained constant throughout the experiment, their correlation cannot be mathematically calculated, resulting in empty cells.
+This actually confirms that our control variables were perfectly stable during the test."
+
